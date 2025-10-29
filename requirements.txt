@@ -1,0 +1,6 @@
+    black
+    isort
+    langchain
+    langchain-ollama
+    langchain-openai
+    python-dotenv
